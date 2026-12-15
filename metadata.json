@@ -1,0 +1,6 @@
+{
+  "name": "Girls Know Ball",
+  "description": "Know the Game. Know the Drama. An editorial NFL educational and lifestyle destination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
